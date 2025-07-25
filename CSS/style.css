@@ -1,0 +1,219 @@
+/* Reset and base styles for better cross-browser compatibility */
+* {
+  box-sizing: border-box;
+}
+
+/* Improved font loading */
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+body {
+  background-color: #aeb197;
+  font-family: 'VT323', monospace;
+  color: #000;
+  padding: 20px;
+  margin: 0;
+  transition: background-color 0.3s ease;
+}
+
+/* Hide the original inputs */
+.retro-radio-group input,
+.retro-checkbox-group input {
+  display: none;
+}
+
+/* Common label styling */
+.retro-radio-group label,
+.retro-checkbox-group label {
+  position: relative;
+  padding-left: 30px;
+  margin-right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* RADIO BUTTON STYLE */
+.retro-radio-group label::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 20px;
+  height: 20px;
+  border: 2px solid black;
+  background: #dde0cb;
+}
+
+/* Selected radio */
+.retro-radio-group input:checked + label::before {
+  content: '█';
+  color: black;
+  font-size: 18px;
+}
+
+/* CHECKBOX STYLE */
+.retro-checkbox-group label::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 20px;
+  height: 20px;
+  border: 2px solid black;
+  background: #dde0cb;
+}
+
+/* Checked state */
+.retro-checkbox-group input:checked + label::before {
+  background: black;
+}
+
+/* Optional: add pixel-like effect */
+.retro-radio-group label::before,
+.retro-checkbox-group label::before {
+  box-shadow: inset -2px -2px 0 #000;
+}
+
+.title {
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 5px;
+  border-bottom: 2px solid black;
+  margin-bottom: 30px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.form-group, .radio-checkbox-group, .toggle-group, .slider-group {
+  margin-bottom: 20px;
+}
+
+input[type="text"], select, textarea, input[type="date"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #dde0cb;
+  border: 2px solid black;
+  font-size: 18px;
+  color: black;
+  box-shadow: inset -2px -2px 0 #000;
+  outline: none;
+}
+
+input[type="text"]:focus, select:focus, textarea:focus, input[type="date"]:focus {
+  border: 3px solid black;
+  box-shadow: inset -3px -3px 0 #000, 0 0 0 2px #aeb197;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+.colored input {
+  background-color: #a2b1c4;
+}
+
+.colored.error input {
+  background-color: #d49494;
+}
+
+.colored.error small {
+  color: red;
+  font-size: 12px;
+}
+
+.tabs button {
+  font-family: 'VT323', monospace;
+  background-color: #dde0cb;
+  border: 2px solid black;
+  margin-right: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: all 0.1s ease;
+}
+
+.tabs button:hover {
+  background-color: #c4c7b0;
+  box-shadow: inset -2px -2px 0 #000;
+}
+
+.tabs button.active {
+  background-color: #a2b1c4;
+  box-shadow: inset 2px 2px 0 #000;
+  transform: translate(1px, 1px);
+}
+
+.toggle-group label {
+  position: relative;
+  padding-left: 30px;
+  margin-right: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Hide the original toggle inputs */
+.toggle-group input[type="checkbox"] {
+  display: none;
+}
+
+/* Toggle switch styling */
+.toggle-group label::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 20px;
+  height: 20px;
+  border: 2px solid black;
+  background: #dde0cb;
+  box-shadow: inset -2px -2px 0 #000;
+}
+
+/* Checked state for toggle */
+.toggle-group input[type="checkbox"]:checked + label::before {
+  content: '✓';
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* RETRO SLIDER STYLING */
+input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 20px;
+  background: #dde0cb;
+  border: 2px solid black;
+  box-shadow: inset -2px -2px 0 #000;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  background: #aeb197;
+  border: 2px solid black;
+  cursor: pointer;
+  box-shadow: -2px -2px 0 #000;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 25px;
+  height: 25px;
+  background: #aeb197;
+  border: 2px solid black;
+  cursor: pointer;
+  box-shadow: -2px -2px 0 #000;
+  border-radius: 0;
+}
