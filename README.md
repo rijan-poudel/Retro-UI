@@ -2,7 +2,7 @@
 
 A collection of retro-styled UI components with a pixel-art aesthetic, perfect for game interfaces or nostalgic web applications.
 
-![Retro UI Components Preview](https://via.placeholder.com/800x400/aeb197/000000?text=Retro+UI+Components)
+[Explore the local demo](index.html)
 
 ## ✨ Features
 
@@ -10,7 +10,7 @@ A collection of retro-styled UI components with a pixel-art aesthetic, perfect f
 - 📱 **Custom form components** - Radio buttons, checkboxes, sliders with retro styling
 - 🎨 **Multiple theme modes** - Switch between different color schemes
 - 🖱️ **Interactive tab system** - Functional buttons with visual feedback
-- 💻 **Cross-browser compatible** - Works across modern browsers
+- **Browser-based** — no framework required
 - 🚀 **Lightweight** - Pure CSS and vanilla JavaScript
 
 ## 🎯 Components Included
@@ -30,14 +30,14 @@ A collection of retro-styled UI components with a pixel-art aesthetic, perfect f
 
 ## 🚀 Demo
 
-[Live Demo](https://yourusername.github.io/retro-ui-components)
+Open [index.html](index.html) in a modern browser. A hosted demo is not currently verified.
 
 ## 📦 Installation
 
 ### Option 1: Clone the Repository
 ```bash
-git clone https://github.com/yourusername/retro-ui-components.git
-cd retro-ui-components
+git clone https://github.com/rijan-poudel/Retro-UI.git
+cd Retro-UI
 ```
 
 ### Option 2: Download CSS Only
@@ -124,10 +124,7 @@ You can modify the CSS to use custom properties for easier theming:
 
 ## 🌐 Browser Support
 
-- ✅ Chrome/Edge (latest)
-- ✅ Firefox (latest)
-- ✅ Safari (latest)
-- ✅ Mobile browsers (iOS Safari, Chrome Mobile)
+Designed for modern browsers; a cross-browser test matrix has not yet been established.
 
 ## 📁 Project Structure
 
@@ -171,8 +168,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **Issues**: [Report bugs or request features](https://github.com/yourusername/retro-ui-components/issues)
+- **GitHub**: [@rijan-poudel](https://github.com/rijan-poudel)
+- **Issues**: [Report bugs or request features](https://github.com/rijan-poudel/Retro-UI/issues)
 
 ---
 
